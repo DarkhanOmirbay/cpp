@@ -28,9 +28,5 @@ int main(){
         cout << colors[j] << endl;  
     }
 
-    return 0;
-
-
-
-
+    return 0; 
 }
