@@ -37,3 +37,7 @@ void swap(std::string &x,std::string &y){
     x=y;
     y=temp;
 }
+
+void test(const int age){
+    age = 18; // it is does not work , bcz we set const age! for security:)
+}
