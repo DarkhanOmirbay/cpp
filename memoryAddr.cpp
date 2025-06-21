@@ -1,5 +1,5 @@
 #include <iostream>
-
+void swap(std::string &x,std::string &y);
 int main(){
 
     std::string name = "Darkhan";
@@ -9,6 +9,31 @@ int main(){
     std::cout << &name << "\n";
     std::cout << &age << "\n";
     std::cout << &student << "\n";
-    return 0;
 
+    // swap 
+
+    std::string x = "Kool-Aid";
+    std::string y = "Water";
+
+    // std::string temp;
+
+    // temp = x;
+    // x=y;
+    // y=temp;
+
+    swap(x,y);
+    std::cout << "X: " << x << std::endl;
+    std::cout << "Y: " << y << std::endl;
+    return 0;
+    
+}
+// void swap(std::string x,std::string y)
+
+// Если мы хотим изменять значение то мы должны давать ссылку на обьект используя &
+// без ссылки , функция просто принимает значение и создает копии , меняет значаение копии а оригнальную нет
+void swap(std::string &x,std::string &y){ 
+    std::string temp;
+    temp = x;
+    x=y;
+    y=temp;
 }
