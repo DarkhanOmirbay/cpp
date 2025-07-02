@@ -4,12 +4,18 @@ void walk(int steps);
 void walk2(int steps);
 int factorial(int num);
 int factorial2(int num);
-
+void printHello(int n);
+int nSum(int n);
 
 int main(){
     walk2(100);
     std::cout << factorial(10) << "\n";
-    std::cout << factorial2(3);
+    std::cout << factorial2(3) << "\n";
+
+    printHello(5);
+    std::cout << nSum(5) << "\n";
+
+
     return 0;
 }
 // iterative way 
@@ -40,4 +46,17 @@ int factorial2(int num){
     }else{
         return 1;
     }
+}
+
+void printHello(int n){
+    if (n==0) return;
+    std::cout << "Hello!\n";
+    printHello(n-1);
+}
+
+int nSum(int n){
+    if (n==0) return 0;
+
+    int res = n + nSum(n-1);
+    return res;
 }
