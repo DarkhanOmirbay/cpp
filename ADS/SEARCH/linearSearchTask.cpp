@@ -24,7 +24,7 @@ int main(){
     cout << endl << endl << "Enter a key : "; cin >> key ;
 
     for (int i = 0; i< 10; i++){
-        if(arr[i]== key){
+        if(arr[i]== key){ // this is linear search 
             counter++;
         }
     }
