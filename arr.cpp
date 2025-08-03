@@ -49,5 +49,11 @@ int main(){
     for(string car : cars){
         cout << car << endl;
     }
+    // creating array with 10 size filled by 0
+    int arraySize = 10;
+    float table [arraySize] = {0};
+    for(float f:table){
+        cout << f << " ";
+    }
     return 0; 
 }
